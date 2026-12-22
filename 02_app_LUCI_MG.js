@@ -9,8 +9,8 @@
  *   - projects/ee-jupedrosocsa/assets/LUCI_MG/luci_mg_municipios_c10
  *
  * Grupo de Pesquisa POLUS (CNPq)
- * Desenvolvimento: Juliana Dias Pedroso
- * Orientação: Profª Teresa Cristina Tarlé Pissarra & Prof. Renato Farias do Valle Jr.
+ * Desenvolvimento: Juliana Dias Pedroso & Prof. Dr. Renato Farias do Valle Jr.
+ * Orientação: Profª Dra. Teresa Cristina Tarlé Pissarra & Prof. Dr. Renato Farias do Valle Jr.
  ******************************************************************************/
 
 // =============================================================================
@@ -321,8 +321,8 @@ sobrePanel.add(ui.Label(
 
 sobrePanel.add(ui.Label(
   'Grupo de Pesquisa POLUS (CNPq)\n' +
-  'Orientação: Profª Teresa Cristina Tarlé Pissarra & Prof. Renato Farias do Valle Jr.\n' +
-  'Desenvolvimento: Juliana Dias Pedroso',
+  'Desenvolvimento: Juliana Dias Pedroso & Prof. Dr. Renato Farias do Valle Jr.\n' +
+  'Orientação: Profª Dra. Teresa Cristina Tarlé Pissarra & Prof. Dr. Renato Farias do Valle Jr.',
   {fontSize: '11px', whiteSpace: 'pre-line', margin: '2px 0 2px 0'}
 ));
 sobrePanel.add(ui.Label('Site do Grupo POLUS', {fontSize: '11px', margin: '0 0 2px 0'}, 'https://www.grupopolus.com/'));
@@ -331,10 +331,11 @@ sobrePanel.add(ui.Label('LinkedIn – Juliana Dias Pedroso', {fontSize: '11px', 
 sobrePanel.add(ui.Label(
   'Referências principais:\n' +
   '• Valle Junior (2008). Tese de Doutorado – UNESP/FCAV.\n' +
+  '• Valle Junior et al. (2013). Global Sci. Technol., 6(1):40–52.\n' +
   '• Valle Junior et al. (2014). Land Use Policy, 41:172–185.\n' +
   '• Valle Junior et al. (2015). Land Use Policy, 43:48–62.\n' +
   '• Valera et al. (2016). Sci. Total Environ., 562:463–473.\n' +
-  '• Costa et al. (2020). Eng. Sanit. Ambient., 25(3):485–496.\n' +
+  '• Costa et al. (2020). Eng. Sanit. Ambient., 25(3):467–476.\n' +
   '• Ramalho Filho & Beek (1995). EMBRAPA-CNPS.\n' +
   '• Embrapa Solos. Aptidão Agrícola do Brasil (1:500.000).\n' +
   '• MapBiomas (2025). Coleção 10 (1985–2024).\n' +

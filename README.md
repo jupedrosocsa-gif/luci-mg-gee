@@ -26,9 +26,20 @@ Google Earth Engine (GEE) application for multitemporal **land-use conflict mode
 
 ### Credits
 
-- **Research Group:** POLUS (CNPq)
-- **Development:** Juliana Dias Pedroso
-- **Supervision:** Prof. Teresa Cristina Tarlé Pissarra & Prof. Renato Farias do Valle Jr.
+- **Research Group:** [POLUS (CNPq)](https://www.grupopolus.com/)
+- **Development:** Juliana Dias Pedroso & Prof. Dr. Renato Farias do Valle Jr.
+- **Supervision:** Prof. Dr. Teresa Cristina Tarlé Pissarra & Prof. Dr. Renato Farias do Valle Jr.
+
+### Methodological References & Data Sources
+
+- **Valle Junior, R. F. (2008).** *Diagnóstico de áreas de risco de erosão e conflito de uso dos solos na bacia do rio Uberaba*. PhD Thesis – UNESP/FCAV.
+- **Valle Junior, R. F. et al. (2013).** Diagnóstico do Conflito de Uso e Ocupação do Solo na Bacia do Rio Uberaba. *Global Science and Technology*, 6(1):40–52. [ResearchGate](https://www.researchgate.net/publication/263367591_Diagnostico_do_Conflito_de_Uso_e_Ocupacao_do_Solo_na_Bacia_do_Rio_Uberaba)
+- **Valle Junior, R. F. et al. (2014).** Environmental land use conflicts: a threat to soil conservation. *Land Use Policy*, 41:172–185. [DOI: 10.1016/j.landusepol.2014.06.006](https://doi.org/10.1016/j.landusepol.2014.06.006)
+- **Valle Junior, R. F. et al. (2015).** Impacts of land use conflicts on riverine ecosystems. *Land Use Policy*, 43:48–62. [DOI: 10.1016/j.landusepol.2014.10.015](https://doi.org/10.1016/j.landusepol.2014.10.015)
+- **Valera, C. A. et al. (2016).** The role of environmental land use conflicts in soil fertility: A study on the Uberaba River basin, Brazil. *Science of the Total Environment*, 562:463–473. [DOI: 10.1016/j.scitotenv.2016.04.046](https://doi.org/10.1016/j.scitotenv.2016.04.046)
+- **Costa, R. C. A. et al. (2020).** Conflito de uso e indicadores morfométricos para a gestão de política de uso do solo. *Engenharia Sanitária e Ambiental*, 25(3):467–476. [DOI: 10.1590/S1413-41522020154825](https://doi.org/10.1590/S1413-41522020154825)
+- **Ramalho Filho, A. & Beek, K. J. (1995).** *Sistema de avaliação da aptidão agrícola das terras*. EMBRAPA-CNPS.
+- **Datasets:** [MapBiomas Collection 10](https://brasil.mapbiomas.org/) (1985–2024) · Embrapa Solos (Agricultural Land Capability 1:500,000) · IBGE (Minas Gerais Municipal Boundaries, 2025).
 
 ---
 
@@ -52,6 +63,17 @@ Aplicação desenvolvida em **Google Earth Engine (GEE)** para diagnóstico mult
 
 ### Créditos
 
-- **Grupo de Pesquisa POLUS (CNPq)**
-- **Desenvolvimento:** Juliana Dias Pedroso
-- **Orientação:** Profª Teresa Cristina Tarlé Pissarra & Prof. Renato Farias do Valle Jr.
+- **Grupo de Pesquisa:** [POLUS (CNPq)](https://www.grupopolus.com/)
+- **Desenvolvimento:** Juliana Dias Pedroso & Prof. Dr. Renato Farias do Valle Jr.
+- **Orientação:** Profª Dra. Teresa Cristina Tarlé Pissarra & Prof. Dr. Renato Farias do Valle Jr.
+
+### Referências Metodológicas e Fontes
+
+- **Valle Junior, R. F. (2008).** *Diagnóstico de áreas de risco de erosão e conflito de uso dos solos na bacia do rio Uberaba*. Tese (Doutorado) – UNESP/FCAV.
+- **Valle Junior, R. F. et al. (2013).** Diagnóstico do Conflito de Uso e Ocupação do Solo na Bacia do Rio Uberaba. *Global Science and Technology*, 6(1):40–52. [ResearchGate](https://www.researchgate.net/publication/263367591_Diagnostico_do_Conflito_de_Uso_e_Ocupacao_do_Solo_na_Bacia_do_Rio_Uberaba)
+- **Valle Junior, R. F. et al. (2014).** Environmental land use conflicts: a threat to soil conservation. *Land Use Policy*, 41:172–185. [DOI: 10.1016/j.landusepol.2014.06.006](https://doi.org/10.1016/j.landusepol.2014.06.006)
+- **Valle Junior, R. F. et al. (2015).** Impacts of land use conflicts on riverine ecosystems. *Land Use Policy*, 43:48–62. [DOI: 10.1016/j.landusepol.2014.10.015](https://doi.org/10.1016/j.landusepol.2014.10.015)
+- **Valera, C. A. et al. (2016).** The role of environmental land use conflicts in soil fertility: A study on the Uberaba River basin, Brazil. *Science of the Total Environment*, 562:463–473. [DOI: 10.1016/j.scitotenv.2016.04.046](https://doi.org/10.1016/j.scitotenv.2016.04.046)
+- **Costa, R. C. A. et al. (2020).** Conflito de uso e indicadores morfométricos para a gestão de política de uso do solo. *Engenharia Sanitária e Ambiental*, 25(3):467–476. [DOI: 10.1590/S1413-41522020154825](https://doi.org/10.1590/S1413-41522020154825)
+- **Ramalho Filho, A. & Beek, K. J. (1995).** *Sistema de avaliação da aptidão agrícola das terras*. EMBRAPA-CNPS.
+- **Bases de dados:** [MapBiomas Coleção 10](https://brasil.mapbiomas.org/) (1985–2024) · Embrapa Solos (Aptidão Agrícola 1:500.000) · IBGE (Malha Municipal MG, 2025).
