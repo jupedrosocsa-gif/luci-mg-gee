@@ -12,6 +12,12 @@ Google Earth Engine (GEE) application for multitemporal **land-use conflict mode
 
 - **Live Web App:** [https://luci-mg-app.onrender.com/](https://luci-mg-app.onrender.com/)
 
+### Visual Outputs (2024)
+
+| Statewide Land-Use Conflict Map (MG) | Statewide Class Distribution |
+| :---: | :---: |
+| ![LUCI-MG 2024 Map](assets/luci_mg_2024_mapa.png) | ![LUCI-MG 2024 Distribution](assets/luci_mg_2024_resumo.png) |
+
 ### Repository Structure
 
 1. **`01_preprocessamento_LUCI_MG.js`** — One-time preprocessing pipeline:
