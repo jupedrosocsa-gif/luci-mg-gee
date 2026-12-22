@@ -1,8 +1,44 @@
-# LUCI-MG — Conflito de Uso do Solo em Minas Gerais (1985–2024)
+# LUCI-MG — Land-Use Conflict Modeling in Minas Gerais (1985–2024)
 
-Aplicação desenvolvida em **Google Earth Engine (GEE)** para diagnóstico multitemporal de conflito de uso do solo (`LUCI = max(0, S - W)`) nos **853 municípios de Minas Gerais**, utilizando **MapBiomas Coleção 10 (30 m)** e **Aptidão Agrícola das Terras (Embrapa 1:500.000)**.
+[![Live App](https://img.shields.io/badge/Live%20App-luci--mg--app.onrender.com-1a9850?style=flat)](https://luci-mg-app.onrender.com/)
 
-## Estrutura
+*Bilingual README — [English](#english) | [Português](#portugu%C3%AAs)*
+
+---
+
+## English
+
+Google Earth Engine (GEE) application for multitemporal **land-use conflict modeling** (`LUCI = max(0, S - W)`) across all **853 municipalities of Minas Gerais, Brazil (1985–2024)** at 30 m spatial resolution, integrating **MapBiomas Collection 10** and **Embrapa Agricultural Land Capability (1:500,000)**.
+
+- **Live Web App:** [https://luci-mg-app.onrender.com/](https://luci-mg-app.onrender.com/)
+
+### Repository Structure
+
+1. **`01_preprocessamento_LUCI_MG.js`** — One-time preprocessing pipeline:
+   - Maps Embrapa Agricultural Land Capability into suitability classes `S` (1–4) and MapBiomas Collection 10 into land-use intensity `W` (1–4), masking urban areas, water bodies, and mining.
+   - Builds the annual `LUCI` stack (`1985–2024`) at `30 m` and precomputes municipal area statistics (`ha_YYYY_c0` to `ha_YYYY_c3`) for all 853 municipalities.
+   - Exports assets to GEE and summary tables to Google Drive.
+
+2. **`02_app_LUCI_MG.js`** — Interactive GEE App:
+   - Annual visualization (`1985–2024`), Historical Mode (`1985–2024`), and Land Capability (`S`).
+   - Instant municipal queries via precomputed tables or on-demand polygon/rectangle calculations.
+   - Time-series charts (`ha` or `%`) and direct export of **CSV** and **GeoTIFF** (`30 m`, with automatic `100 m` fallback for large municipalities).
+
+### Credits
+
+- **Research Group:** POLUS (CNPq)
+- **Development:** Juliana Dias Pedroso
+- **Supervision:** Prof. Teresa Cristina Tarlé Pissarra & Prof. Renato Farias do Valle Jr.
+
+---
+
+## Português
+
+Aplicação desenvolvida em **Google Earth Engine (GEE)** para diagnóstico multitemporal de conflito de uso do solo (`LUCI = max(0, S - W)`) nos **853 municípios de Minas Gerais (1985–2024)**, utilizando **MapBiomas Coleção 10 (30 m)** e **Aptidão Agrícola das Terras (Embrapa 1:500.000)**.
+
+- **Aplicação Web:** [https://luci-mg-app.onrender.com/](https://luci-mg-app.onrender.com/)
+
+### Estrutura
 
 1. **`01_preprocessamento_LUCI_MG.js`** — Script de pré-processamento (execução única):
    - Converte a Aptidão Agrícola Embrapa em classes `S` (1 a 4) e o MapBiomas Coleção 10 em intensidade de uso `W` (1 a 4), mascarando áreas urbanas, corpos d'água e mineração.
@@ -14,7 +50,7 @@ Aplicação desenvolvida em **Google Earth Engine (GEE)** para diagnóstico mult
    - Consulta instantânea dos 853 municípios via tabela pré-calculada ou cálculo sob demanda por polígono/retângulo desenhado.
    - Gráficos de série histórica (`ha` ou `%`) e exportação direta de **CSV** e **GeoTIFF** (`30 m`, com fallback automático para `100 m` em municípios extensos).
 
-## Créditos
+### Créditos
 
 - **Grupo de Pesquisa POLUS (CNPq)**
 - **Desenvolvimento:** Juliana Dias Pedroso
